@@ -4,7 +4,7 @@ package app.myspoti.catalog
 import okhttp3.OkHttpClient
 
 /** The providers that need no account, in the order they are asked unless the user changes it. */
-val DEFAULT_ORDER = listOf("deezer", "ytmusic", "tidal", "itunes", "musicbrainz")
+val DEFAULT_ORDER = listOf("deezer", "ytmusic", "tidal", "itunes", "musicbrainz", "soundcloud")
 
 /**
  * The providers that need no account, by id, each made once (with [scriptSet], the verified downloaded scripts over the
@@ -34,6 +34,8 @@ fun accountlessProviders(
         "itunes" to ITunes(web("itunes", 3_100), countryCode),
         // One request a second, for each address.
         "musicbrainz" to MusicBrainz(web("musicbrainz", 1_100), web("listenbrainz", 500)),
+        // The uploads of SoundCloud, through the API at SOUNDCLOUD_API (the one that no other catalog lists).
+        "soundcloud" to SoundCloud(web("soundcloud", 250)),
     )
 }
 
