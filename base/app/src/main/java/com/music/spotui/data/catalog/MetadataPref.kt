@@ -40,6 +40,7 @@ internal object MetadataOrder {
         "tidal" -> "Tidal"
         "itunes" -> "iTunes"
         "musicbrainz" -> "MusicBrainz"
+        "soundcloud" -> "SoundCloud"
         else -> id
     }
 }
