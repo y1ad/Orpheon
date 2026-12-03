@@ -11,7 +11,7 @@ import app.myspoti.api.Track
 import kotlinx.serialization.json.JsonObject
 
 /** Where the SoundCloud API of this build runs: the project at https://github.com/y1ad/soundcloud-api on Vercel. */
-const val SOUNDCLOUD_API = "https://soundcloud-api.vercel.app"
+const val SOUNDCLOUD_API = "https://soundcloud-api-nu.vercel.app"
 
 /** Its `API_KEY`, when the project sets one (empty: none). */
 const val SOUNDCLOUD_KEY = ""
